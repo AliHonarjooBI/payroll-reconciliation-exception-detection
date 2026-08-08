@@ -128,6 +128,8 @@ Potential discrepancies can result from issues such as:
 
 The workflow highlights affected records in the Excel output so HR or payroll staff can investigate the underlying timesheet and payroll information before the payroll cycle is finalized.
 
+The program also flags employees who record **0 worked hours for three consecutive biweekly pay periods**. Repeated zero-hour records may indicate that an employee has separated, retired, been laid off, or otherwise should no longer remain in the active payroll population, so the record is routed for HR/payroll review.
+
 ![Exception review and resolution workflow](images/04-exception-review-resolution-workflow.png)
 
 This makes the reconciliation a **preventive control** rather than only a historical error-detection report.
