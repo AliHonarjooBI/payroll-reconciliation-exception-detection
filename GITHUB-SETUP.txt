@@ -1,0 +1,76 @@
+PROJECT 3 — GITHUB SETUP
+
+Repository name:
+payroll-reconciliation-exception-detection
+
+Description:
+Cross-system payroll reconciliation and exception detection using workforce timekeeping data and Oracle PeopleSoft payroll records.
+
+Visibility:
+Public
+
+CREATE THE REPOSITORY
+
+1. Sign in to GitHub as AliHonarjooBI.
+2. Click + > New repository.
+3. Use the repository name and description above.
+4. Set visibility to Public.
+5. Leave Add a README file unchecked.
+6. Leave .gitignore and license as None.
+7. Click Create repository.
+
+UPLOAD
+
+Upload:
+- README.md
+- images/
+
+The images folder contains:
+- 01-cross-system-payroll-reconciliation.png
+- 02-payroll-rule-evaluation-model.png
+- 03-employee-level-reconciliation-flow.png
+- 04-exception-review-resolution-workflow.png
+
+Suggested commit message:
+Add payroll reconciliation and exception-detection case study
+
+Suggested repository topics:
+payroll
+peoplesoft
+data-reconciliation
+exception-detection
+internal-controls
+business-intelligence
+data-cleaning
+excel
+public-institutions
+synthetic-data
+
+REPOSITORY CONFIGURATION
+
+Recommended:
+- Public
+- No template
+- No auto-generated README
+- No .gitignore
+- No license for now
+- Issues: not needed
+- Projects: not needed
+- Wiki: not needed
+- Discussions: not needed
+- Sponsorships: not needed
+
+CONFIDENTIALITY CHECK
+
+Do not upload:
+- real employee names or IDs
+- real worked hours
+- real salary/hourly rates
+- real payroll amounts
+- real leave histories
+- internal payroll codes that are not public
+- production source code
+- proprietary payroll rules
+- internal file paths
+- system credentials
+- confidential system screenshots
